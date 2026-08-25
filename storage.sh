@@ -7,3 +7,6 @@ df -h
 echo ""
 echo "Arbeitsspeicher:"
 free -h
+echo ""
+echo "Inode-Belegung (Dateisystem-Details):"
+df -i
