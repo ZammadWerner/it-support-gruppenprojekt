@@ -10,3 +10,6 @@ free -h
 echo ""
 echo "Inode-Belegung (Dateisystem-Details):"
 df -i
+echo ""
+echo "Blockgeraete und Partitionen:"
+lsblk
