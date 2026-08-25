@@ -9,3 +9,6 @@ hostname -I
 echo ""
 echo "Routing:"
 ip route
+echo ""
+echo "DNS-Konfiguration:"
+cat /etc/resolv.conf
