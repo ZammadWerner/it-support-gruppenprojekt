@@ -12,3 +12,6 @@ ip route
 echo ""
 echo "DNS-Konfiguration:"
 cat /etc/resolv.conf
+echo ""
+echo "Netzwerk-Interface-Statistiken:"
+ip -s link
