@@ -9,3 +9,9 @@ uptime
 echo ""
 echo "Kernel:"
 uname -r
+echo ""
+echo "Aktuelles Datum:"
+date
+echo ""
+echo "Aktueller Benutzer:"
+whoami
